@@ -5,7 +5,7 @@
 #          este ficheiro; o resto do programa adapta-se automaticamente.
 # @author Afonso Monteiro Coelho, Diana de Oliveira Inacio,
 #         Maria Margarida Sá Lima Galrão, Rebeca Gonçalves Guerreiro
-# @version 0.1
+# @version 2.0
 
 ## Número de elementos de cada vetor.
 N = 20

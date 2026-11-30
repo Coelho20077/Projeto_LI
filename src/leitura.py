@@ -5,7 +5,7 @@
 #          entrada é válida.
 # @author Afonso Monteiro Coelho, Diana de Oliveira Inacio,
 #         Maria Margarida Sá Lima Galrão, Rebeca Gonçalves Guerreiro
-# @version 0.1
+# @version 2.0
 
 
 def ler_inteiro(mensagem, minimo, maximo):
