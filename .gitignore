@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Documentação gerada (volta a gerar-se com: doxygen Doxyfile)
+docs/
+
+# Ficheiros temporários do LaTeX
+relatorio/*.aux
+relatorio/*.log
+relatorio/*.out
+relatorio/*.toc
+relatorio/*.lof
+relatorio/*.lot
+relatorio/*.lol
+relatorio/*.bbl
+relatorio/*.blg
+
+# PyCharm
+.venv/
+.idea/
